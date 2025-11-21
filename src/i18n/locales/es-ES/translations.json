@@ -1,0 +1,17 @@
+{
+    "filter subtitle - we compiled a list": "Entre más de 1000 nombres caninos únicos y adorables, seguro que encontrarás la opción ideal para tu nuevo cachorro.",
+    "filter slider title": "Busca el nombre perfecto",
+    "filter gender selector title": "Sexo",
+    "filter gender female": "Femenino",
+    "filter gender male": "Masculino",
+    "filter gender both": "Cualquiera",
+    "alphabet": "A-B-C-D-E-F-G-H-I-J-K-L-M-N-O-P-Q-R-S-T-U-V-W-X-Y-Z",
+    "Empty search result title": "Lo sentimos, no encontramos resultados.",
+    "Empty search result description": "Limpia tus filtros y vuelve a intentarlo.",
+    "Reset filters button": "Limpia tus filtros",
+    "loading text": "Cargando nombres...",
+    "load more button": "Carga más",
+    "category singular": "Categoría",
+    "category plural": "Categorías",
+    "end of names list": "¡Eso es todo! Se han mostrado todos los resultados disponibles."
+}
